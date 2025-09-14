@@ -65,3 +65,32 @@ document.addEventListener("keydown", (event) => {
    window.location.href = selectedItem.className;
   }
 });
+function down() {
+   items[index].classList.remove("selected");
+
+    // move to next (wrap around at the end)
+    if (index === items.length - 1) {
+      index = 0;
+    } else {
+      index++;
+    } 
+
+    // add arrow to new item
+    items[index].classList.add("selected");
+}
+function up() {
+  items[index].classList.remove("selected");
+
+    // move up (wrap around at the start)
+    if (index === 0) {
+      index = items.length - 1;
+    } else {
+      index--;
+    }
+
+    items[index].classList.add("selected");
+}
+function enter() {
+   const selectedItem = items[index];
+   window.location.href = selectedItem.className;
+}
