@@ -1,0 +1,73 @@
+body{
+        font-family: Arial, sans-serif;
+        background-image: linear-gradient(to right, #4644e0, #3099e0);
+        background-color: #f0f0f0;
+        margin: 20px;
+        color: black;
+        height: 100%;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+}
+#container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: fit-content;
+        width: fit-content;
+        flex-direction: column;
+        background-color: white;
+        border: 3px solid black;
+        border-radius: 15px;
+}
+#container:hover{
+        background-color: #f0f0f0;
+        box-shadow: black 0px 5px 15px;
+        transform: scale(1.1);
+        transition: all 0.2s ease-in-out;
+}
+#container:not(:hover) {
+        transform: scale(1);
+        transition: all 0.2s ease-in-out;
+}
+p {
+        font-size: 25px;
+        margin: 20px;
+        text-align: center;
+        padding: 20px;
+}
+h1{
+        padding: 20px;
+}
+a{
+        font-size: 50px;
+        text-decoration: none;
+        margin-bottom: 20px;
+        color: black;
+        padding: 20px;
+}
+#link2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: fit-content;
+        width: 96vh;
+        flex-direction: column;
+        background-color: white;
+        border: 3px solid black;
+        border-radius: 15px;
+        margin: 20px;
+        box-shadow: black 0px 5px 15px;
+}
+#link2:hover{
+        background-color: #f0f0f0;
+        box-shadow: black 0px 5px 15px;
+        transform: scale(1.1);
+        transition: all 0.3s ease-in-out;
+}
+#link2:not(:hover) {
+        transform: scale(1);
+        transition: all 0.3s ease-in-out;
+}
